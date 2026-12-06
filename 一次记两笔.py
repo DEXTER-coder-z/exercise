@@ -1,0 +1,5 @@
+item1 = input('买了什么：')
+cost1 =float(input('花了多少钱：'))
+item2 =input('买了什么：')
+cost2 =float(input('花了多少钱：'))
+print(f'{item1} {cost1:.2f} 元，{item2} {cost2:.2f} 元，一共 {cost1+cost2:.2f} 元')
